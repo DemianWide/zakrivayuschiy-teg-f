@@ -1,16 +1,305 @@
-/* Здесь вы напишете основную часть стилей страницы.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
 .page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--main-font);
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  font-variation-settings: var(--font-weight-text);
+  background-color: var(--bg-color-page);
+  background-image: var(--background-image);
+  font-size: 18px;
+  background-size: cover;
+  background-attachment: fixed;
+  padding-block: 100px;
+}
+
+.header {
+  font-family: var(--accent-font);
+  text-transform: uppercase;
+  display: flex;
+  min-height: 368px;
+  flex-direction: column;
+  row-gap: 20px;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-color-white);
+  width: var(--width);
+  background-size: cover;
+  padding-block: var(--header-padding-block);
+  border: 2px solid var(--border-color-black);
+  margin-bottom: 98px;
+}
+
+.header-logo {
+  font-size: var(--font-size-header-logo);
+}
+
+.header-title {
+  font-size: var(--font-size-header-title);
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+  --width: clamp(375px, 260.56px + 30.52vw, 700px);
+  inline-size: var(--width);
+}
+
+.card-item {
+  border: 2px solid var(--border-color-black);
+}
+
+.card-title {
+  background-color:var(--bg-color-white);
+  font-weight: var(--font-weight-title);
+  font-size: 18px;
+  padding-inline: 10px;
+  padding-block-start: 4px;
+  padding-block-end: 5px;
+}
+
+.bg-image-container {
+  position: relative;
+}
+
+img {
+  object-position: center center;
+  object-fit: cover;
+  max-inline-size: 100%;
+}
+
+.label {
+  font-family: var(--accent-font);
+  font-size: 14px;
+  text-transform: uppercase;
+  text-shadow:
+    1px 1px 0 var(--text-stroke-color),
+    -1px -1px 0 var(--text-stroke-color),
+    1px -1px 0 var(--text-stroke-color),
+    -1px 1px 0 var(--text-stroke-color);
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  mix-blend-mode: hard-light;
+  opacity: 50%;
+  z-index: 1;
+}
+
+@supports((text-stroke: 1px var(--text-stroke-color)) or (-webkit-text-stroke: 1px var(--text-stroke-color))) {
+  .label {
+    -webkit-text-stroke: 1px var(--text-stroke-color);
+    text-stroke: 1px var(--text-stroke-color);
+    text-shadow: none;
+  }
+}
+
+.card-description {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color-white);
+  padding: 25px;
+  row-gap: 25px;
+  margin-top: -4px;
+}
+
+.section-button {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.filter-grayscale {
+  filter:grayscale(0.7);
+}
+
+.filter-saturate {
+  filter: saturate(4);
+}
+
+.filter-hue-rotate {
+  filter:hue-rotate(20deg)
+}
+
+.filter-opacity-hue-rotate {
+  filter:hue-rotate(90deg) contrast(0.5)
+}
+
+.filter-mix {
+  filter: invert(0.7) contrast(1) brightness(100%);
+}
+
+.filter-invert {
+  filter: invert(0.8);
+}
+
+.filter-blur {
+  filter: blur(0.3rem);
+}
+
+.filter-sepia {
+  filter:sepia();
+}
+
+.button {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: center;
+  font-size: 14px;
+  font-family: var(--accent-font);
+  padding-inline: 35px;
+  padding-block: 12.5px;
+  line-height: 90%;
+  border: 2px solid #000;
+  background-color: #fff;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.button__text {
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  display: block;
+  mix-blend-mode: difference;
+}
+
+.button::before{
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: #000;
+  transform: translateX(-100%);
+  transition: transform 0.5s ease-in-out;
+  z-index: 2;
+}
+
+.button:hover::before {
+  transform: translateX(0);
+}
+
+.button-container {
+  font-size: 14px;
+  font-family: var(--accent-font);
+  display: flex;
+  justify-content: center;
+  margin-block-start: 50px;
+}
+
+.card__icon-button {
+  background-color: transparent;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border 0.3s ease;
+  height: 36px;
+  width: 39px;
+}
+
+.card__icon-button:focus {
+  outline: none;
+}
+
+.card__icon-button:focus-visible {
+  border-color: #000;
+}
+
+.save-discet {
+  width: 21px;
+  height: 21px;
+  position: relative;
+  z-index: 2;
+  mix-blend-mode: difference;
+  color: #fff;
+}
+
+.button-save {
+  column-gap: 8px;
+  justify-content: center;
+  padding-inline: 20px;
+  padding-block: 15px;
+  height: auto;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  box-shadow: 2px 2px 0 black;
+}
+
+.button-save:focus {
+  outline: none;
+}
+
+.button-save:focus-visible {
+  box-shadow: 2px 2px 0 black;
+}
+
+.modal {
+  display: none;
+}
+
+.modal[open] {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+  font-family: var(--accent-font);
+  text-transform: uppercase;
+  max-width: clamp(341px, 327.15px + 3.69vw, 353px);
+  padding: 30px;
+}
+
+.modal[open]::backdrop {
+  background-color: rgb(0 0 0 / 0.75);
+}
+
+svg {
+  flex-shrink: 0;
+}
+
+.dialog-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.dialog-header {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.dialog-button {
+  padding-inline: 0;
+  justify-content: center;
+  width: 100%;
+  height: 38px;
+}
+
+@media (width <= 375px) {
+  .header {
+    margin-bottom: 100px;
+  }
+
+  .button-save {
+    flex-direction: column;
+    row-gap: 8px;
+  }
+
+  .save-discet {
+    width: 28px;
+    height: 28px;
+  }
+
+  .modal[open] {
+    padding-inline: 40px;
+  }
 }

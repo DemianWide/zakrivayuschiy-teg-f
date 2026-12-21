@@ -1,1 +1,20 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --main-font: 'Inter-variable', sans-serif;
+  --accent-font: 'PressStart2P-Regular', sans-serif;
+  --font-weight-text: 'wght' 400;
+  --font-weight-title: 785;
+  --bg-color-page: rgba(255, 255, 255, 1);
+  --bg-color-white: #fff;
+  --button-text-color: #fff;
+  --text-stroke-color: #fff;
+  --border-color-black: #000;
+  --background-image: repeating-linear-gradient(to bottom, #d3d3d3 0 2px, rgb(211 211 211 / 0) 2px 4px), repeating-linear-gradient(to right, #d3d3d3 0 2px, rgb(211 211 211 / 0) 2px 4px),
+  linear-gradient(to bottom, #e7e7e7, #e7e7e7 0.01%, #1a1a1a 100%);
+  --font-size-header-logo: clamp(3.0625rem, 2.2204rem + 4.2105vw, 4.0625rem);
+  --font-size-header-title: clamp(14px, 10.83px + 0.845vw, 23px);
+  --width: clamp(375px, 259.16px + 30.89vw, 704px);
+  --header-padding-block: clamp(122px, 119.09px + 0.91vw, 130px);
+  --animation-fill-color: red;
+  --animation-fill-color-black: #000;
+}
