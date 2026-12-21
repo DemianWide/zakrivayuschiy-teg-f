@@ -170,7 +170,7 @@ img {
   mix-blend-mode: difference;
 }
 
-.button::before{
+.button::before {
   content: '';
   position: absolute;
   inset: 0;
