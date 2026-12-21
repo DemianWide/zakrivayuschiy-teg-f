@@ -6,7 +6,7 @@
     <title>Закрывающий тег</title>
     <link rel="icon" href="./images/favicon.ico" sizes="any" />
     <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="apple-touch-icon" href="./images/favicon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -27,6 +27,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/HTML&gt;</span>
             <img
+              loading="lazy"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
             />
@@ -42,13 +43,14 @@
               меня открылось
             </p>
             <div class="section-button">
-              <button class="card__icon-button">
+              <button class="card__icon-button" aria-label="иконка сердца">
                 <svg
                   class="like-icon"
                   width="39"
                   height="36"
                   viewBox="0 0 39 36"
                   fill="none"
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <g class="heart">
@@ -86,6 +88,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/CSS&gt;</span>
             <img
+              loading="lazy"
               class="filter-grayscale"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
@@ -100,7 +103,7 @@
               начать? а вдруг будет слишком сложно? что, если я не справлюсь?
             </p>
             <p>
-              По началу было действительно непросто. Вроде бы все изучил, но
+              Поначалу было действительно непросто. Вроде бы все изучил, но
               когда пришла пора писать чистый код, тогда уже появляется первый
               страх, а с чего бы начать. Но со временем, учишься быстро
               понимать, как лучше начать.
@@ -113,7 +116,7 @@
                   height="36"
                   viewBox="0 0 39 36"
                   fill="none"
-                  aria-hidden="true"                 
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                 >
                   <g class="heart">
@@ -140,7 +143,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -151,6 +157,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/Победа&gt;</span>
             <img
+              loading="lazy"
               class="filter-saturate"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
@@ -202,7 +209,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -213,6 +223,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/Идеал&gt;</span>
             <img
+              loading="lazy"
               class="filter-hue-rotate"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
@@ -266,7 +277,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -275,9 +289,10 @@
         <li class="card-item">
           <h2 class="card-title">2 спринт: О тех, кто рядом</h2>
           <div class="bg-image-container">
-            <span class="label">&lt;/HTML&gt;</span>
+            <span class="label">&lt;/Поддержка&gt;</span>
             <img
-              class="filter-mix"
+              loading="lazy"
+              class="filter-invert"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
             />
@@ -331,7 +346,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -342,6 +360,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/Тяжесть&gt;</span>
             <img
+              loading="lazy"
               class="filter-sepia"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
@@ -354,7 +373,7 @@
               время посмотреть на задачу под другим углом.
             </p>
             <p>
-              Этот спринт, давался тяжелее предыдущих, здесь от меня требовалось
+              Этот спринт давался тяжелее предыдущих, здесь от меня требовалось
               уже знание, всех предыдущих тем в совокупе. В какой-то момент
               иногда было даже тяжело вспомнить даже банальные вещи, которые в
               предыдущих задачах, отлетали как семечки, но я не сдался и смог
@@ -395,7 +414,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -406,6 +428,7 @@
           <div class="bg-image-container">
             <span class="label">&lt;/Мотивация&gt;</span>
             <img
+              loading="lazy"
               class="filter-blur"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
@@ -462,7 +485,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -473,7 +499,8 @@
           <div class="bg-image-container">
             <span class="label">&lt;/Исход&gt;</span>
             <img
-              class="filter-opacity-hue-rotate"
+              loading="lazy"
+              class="filter-mix"
               src="./images/background-image.png"
               alt="фургон на ночной дороге"
             />
@@ -491,7 +518,7 @@
               И вот я заканчиваю очередной спринт, проверяю и сверяюсь с ТЗ,
               смотрю и исправляю косяки и понимаю, что я уже проделал достаточно
               немалый путь и понял что такое верстка пусть и на базовом уровне,
-              но уже могу читать ТЗ разбиратьс в чужом коде и даже критиковать с
+              но уже могу читать ТЗ разбираться в чужом коде и даже критиковать с
               какой-то стороны и смотря каким профессионалом я становлюсь, это
               великолепно.
             </p>
@@ -530,7 +557,10 @@
                   />
                 </svg>
               </button>
-              <button class="button card__like-button" aria-label="поставить лайк">
+              <button
+                class="button card__like-button"
+                aria-label="поставить лайк"
+              >
                 <span class="button__text">Like</span>
               </button>
             </div>
@@ -548,7 +578,7 @@
           <svg viewBox="0 0 39 39" class="save-discet">
             <use href="./svg/floppy.svg#save-discet"></use>
           </svg>
-          <span class="button__text"> Сохранить на память </span>
+          <span class="button__text">Сохранить на память</span>
         </button>
       </div>
       <dialog class="modal" id="dialog-id">
@@ -559,7 +589,11 @@
           <h2 class="dialog-header">Вставьте дискету, чтобы продолжить</h2>
         </div>
         <form method="dialog">
-          <button class="button dialog-button" type="submit" aria-label="кнопка закрытия модального окна">
+          <button
+            class="button dialog-button"
+            type="submit"
+            aria-label="кнопка закрытия модального окна"
+          >
             <span class="button__text">ОК</span>
           </button>
         </form>

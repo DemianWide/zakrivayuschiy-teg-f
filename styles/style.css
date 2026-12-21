@@ -6,8 +6,7 @@
   min-inline-size: 320px;
   min-block-size: 100dvb;
   font-variation-settings: var(--font-weight-text);
-  background-color: var(--bg-color-page);
-  background-image: var(--background-image);
+  background-color: var(--bg-color-white);
   font-size: 18px;
   background-size: cover;
   background-attachment: fixed;
@@ -25,7 +24,6 @@
   align-items: center;
   background-color: var(--bg-color-white);
   width: var(--width);
-  background-size: cover;
   padding-block: var(--header-padding-block);
   border: 2px solid var(--border-color-black);
   margin-bottom: 98px;
@@ -52,8 +50,8 @@
 }
 
 .card-title {
-  background-color:var(--bg-color-white);
-  font-weight: var(--font-weight-title);
+  background-color: var(--bg-color-white);
+  font-variation-settings: var(--font-weight-title);
   font-size: 18px;
   padding-inline: 10px;
   padding-block-start: 4px;
@@ -87,7 +85,7 @@ img {
   z-index: 1;
 }
 
-@supports((text-stroke: 1px var(--text-stroke-color)) or (-webkit-text-stroke: 1px var(--text-stroke-color))) {
+@supports ((text-stroke: 1px var(--text-stroke-color)) or (-webkit-text-stroke: 1px var(--text-stroke-color))) {
   .label {
     -webkit-text-stroke: 1px var(--text-stroke-color);
     text-stroke: 1px var(--text-stroke-color);
@@ -112,7 +110,7 @@ img {
 }
 
 .filter-grayscale {
-  filter:grayscale(0.7);
+  filter: grayscale(0.7);
 }
 
 .filter-saturate {
@@ -120,19 +118,15 @@ img {
 }
 
 .filter-hue-rotate {
-  filter:hue-rotate(20deg)
-}
-
-.filter-opacity-hue-rotate {
-  filter:hue-rotate(90deg) contrast(0.5)
+  filter: hue-rotate(20deg);
 }
 
 .filter-mix {
-  filter: invert(0.7) contrast(1) brightness(100%);
+  filter: hue-rotate(90deg) contrast(0.5);
 }
 
 .filter-invert {
-  filter: invert(0.8);
+  filter: invert(0.7);
 }
 
 .filter-blur {
@@ -140,7 +134,7 @@ img {
 }
 
 .filter-sepia {
-  filter:sepia();
+  filter: sepia();
 }
 
 .button {
@@ -149,21 +143,21 @@ img {
   position: relative;
   justify-content: flex-end;
   align-items: center;
-  align-content: center;
   font-size: 14px;
   font-family: var(--accent-font);
   padding-inline: 35px;
   padding-block: 12.5px;
   line-height: 90%;
-  border: 2px solid #000;
-  background-color: #fff;
+  height: 38px;
+  border: 2px solid var(--border-color-black);
+  background-color: var(--button-text-color);
   cursor: pointer;
   transition: box-shadow 0.3s ease;
   z-index: 1;
 }
 
 .button__text {
-  color: #fff;
+  color: var(--button-text-color);
   position: relative;
   z-index: 2;
   display: block;
@@ -174,7 +168,7 @@ img {
   content: '';
   position: absolute;
   inset: 0;
-  background-color: #000;
+  background-color: var(--animation-fill-color-black);
   transform: translateX(-100%);
   transition: transform 0.5s ease-in-out;
   z-index: 2;
@@ -185,18 +179,19 @@ img {
 }
 
 .button-container {
-  font-size: 14px;
-  font-family: var(--accent-font);
   display: flex;
   justify-content: center;
   margin-block-start: 50px;
 }
 
 .card__icon-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: transparent;
   border: 2px solid transparent;
   cursor: pointer;
-  transition: border 0.3s ease;
+  transition: border-color 0.3s ease;
   height: 36px;
   width: 39px;
 }
@@ -206,7 +201,7 @@ img {
 }
 
 .card__icon-button:focus-visible {
-  border-color: #000;
+  border-color: var(--border-color-black);
 }
 
 .save-discet {
@@ -215,7 +210,7 @@ img {
   position: relative;
   z-index: 2;
   mix-blend-mode: difference;
-  color: #fff;
+  color: var(--button-text-color);
 }
 
 .button-save {
@@ -223,7 +218,6 @@ img {
   justify-content: center;
   padding-inline: 20px;
   padding-block: 15px;
-  height: auto;
 }
 
 .button:focus {
@@ -231,15 +225,7 @@ img {
 }
 
 .button:focus-visible {
-  box-shadow: 2px 2px 0 black;
-}
-
-.button-save:focus {
-  outline: none;
-}
-
-.button-save:focus-visible {
-  box-shadow: 2px 2px 0 black;
+  box-shadow: 2px 2px 0 var(--border-color-black);
 }
 
 .modal {
@@ -281,7 +267,6 @@ svg {
   padding-inline: 0;
   justify-content: center;
   width: 100%;
-  height: 38px;
 }
 
 @media (width <= 375px) {
